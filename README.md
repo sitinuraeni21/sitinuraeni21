@@ -3,7 +3,7 @@ Hi, I am software and development game student. I am still in the learning stage
 
 
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/SitiNuraeni ) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sitinuraeni1418) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siti.nuraeniofficial97@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sitinuraeni1418) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siti.nuraeniofficial97@gmail.com) 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=sitinuraeni21 &theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=sitinuraeni21 &theme=ambient_gradient&hide_border=true)<br/>
