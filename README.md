@@ -1,24 +1,35 @@
-# 💫 About Me:
-Hi, I am software and development game student. I am still in the learning stage.
+# Hi, I'm Aeni! 
 
+### Software & Game Development Student | Aspiring Web Developer
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sitinuraeni1418) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siti.nuraeniofficial97@gmail.com) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sitinuraeni21 &theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sitinuraeni21 &theme=ambient_gradient&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sitinuraeni21 &theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+I'm a student majoring in Software and Game Development (PPLG), currently exploring web development and improving my programming skills.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sitinuraeni21 &theme=ambient_gradient&no-frame=true&no-bg=false&margin-w=4)
+## About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+- Currently learning **HTML, CSS, and JavaScript**.
+- Interested in web development and UI design.
+- Exploring new technologies through hands-on projects.
+- Continuously learning and improving my skills.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sitinuraeni21 &limit=5&theme=ambient_gradient&combine_all_yearly_contributions=true)
+## Tech Stack
+
+**Currently Learning:**
+- HTML
+- CSS
+- JavaScript
+
+## Connect With Me
+
+[Instagram](https://instagram.com/its_sitinuraenii)
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=sitinuraeni21&theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=false)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=sitinuraeni21&theme=ambient_gradient&hide_border=true)
+
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=sitinuraeni21&layout=compact&theme=ambient_gradient&hide_border=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=sitinuraeni21 &icon=9&color=5)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Always learning, always building.*
